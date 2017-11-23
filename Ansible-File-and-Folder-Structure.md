@@ -15,10 +15,10 @@ There are many ways to structure the Ansible repository, however this is the for
 The actual configuration file used for this repository is within this repository and here as our example:
 ```yml
 {
-    "ip": "ocpmasterV.dbpoc.uk", #The hostname of our master OpenShift Node
+    "ip": "0.0.0.1", #The hostname of our master OpenShift Node
     "credentials": {
-        "userName":"vagrant",
-        "password":"vagrant"
+        "userName":"USERNAME",
+        "password":"PASSWORD"
         },
 }
 ```
