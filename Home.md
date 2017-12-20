@@ -6,6 +6,6 @@ Welcome to the Ansible_deployment_to_Openshift wiki!
 
 Here we will store any required documentation needed for this repository 😄 
 
-- [File and Folder Structure](../wiki/Asnible-File-and-Folder-Structure)
+- [File and Folder Structure](../wiki/Ansible-File-and-Folder-Structure)
 - [Basic CLI Commands for OpenShift](../wiki/OpenShift-CLI-Operations)
 - [HOW TO: Get OpenShift Token](../wiki/HOW-TO:-Getting-Token%3F)
